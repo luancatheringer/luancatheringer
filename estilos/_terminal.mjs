@@ -522,8 +522,13 @@ export function montarEstilo() {
       const insta = cfg.links.find((l) => l.rede === 'Instagram' && l.url);
       const r = cfg.resumo;
       const altResumo = `luan --stats: ${r.linhas.map((l) => `${l.rotulo} ${l.valor.toLocaleString('pt-BR')}`).join('; ')}; ${r.grande.rotulo} ${r.grande.valor}.`;
+      // texto de verdade logo abaixo do topo: o que ele faz, em linguagem simples, com exemplos
+      const ap = cfg.apresentacao;
+      const apresentacao = ap
+        ? `\n<h3>${esc(ap.texto)}</h3>\n\n<ul>\n${ap.exemplos.map((e) => `<li>${esc(e)}</li>`).join('\n')}\n</ul>\n`
+        : '';
       return `<p>${comLink(cfg.urlCurriculo, img('topo', `${cfg.nome}: ${cfg.bio}`, 'width="100%"'))}</p>
-
+${apresentacao}
 <p>${img('resumo', altResumo, 'width="100%"')}</p>
 
 <p>${comLink(principal.link, img('destaque', `${principal.titulo}: ${(principal.modulos ?? []).join(', ')}`, 'width="100%"'))}</p>

@@ -27,6 +27,7 @@ export function curriculoMarkdown(cfg, dados, { topo = '', resumo = '', imagem =
     '',
     p(dados.resumo),
     '',
+    ...(dados.destaques?.length ? ['## Em 30 segundos', '', ...dados.destaques.map((d) => `- ${p(d)}`), ''] : []),
     ...(dados.glossario?.length ? ['**Para entender os termos**', '', ...dados.glossario.map(([t, d]) => `- **${t}:** ${d}`), ''] : []),
     ...(resumo ? [`<p>${resumo}</p>`, ''] : []),
     '## Experiência',
@@ -65,6 +66,7 @@ export function curriculoHtml(cfg, dados, { topo = '', resumo = '', imagem = () 
   let h = topo ? `<p id="caso-topo">${topo}</p>\n` : '<span id="caso-topo"></span>\n';
   h += `<p><b>${esc(dados.cargo)}</b><br>${esc(dados.local)}${insta ? ` · <a href="${esc(insta.url)}">${esc(insta.texto)}</a>` : ''} · <a href="https://github.com/${esc(cfg.usuario)}">github.com/${esc(cfg.usuario)}</a></p>\n`;
   h += `<h2>Resumo</h2>\n<p>${esc(p(dados.resumo))}</p>\n`;
+  if (dados.destaques?.length) h += `<h2>Em 30 segundos</h2>\n<ul>${dados.destaques.map((d) => `<li>${esc(p(d))}</li>`).join('')}</ul>\n`;
   if (dados.glossario?.length) h += `<p><b>Para entender os termos</b></p>\n<ul>${dados.glossario.map(([t, d]) => `<li><b>${esc(t)}:</b> ${esc(d)}</li>`).join('')}</ul>\n`;
   if (resumo) h += `<p>${resumo}</p>\n`;
   h += '<h2>Experiência</h2>\n';

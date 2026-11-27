@@ -15,6 +15,17 @@ export default {
   // Frase de apresentação (a mesma do Instagram)
   bio: 'Automatizo o operacional que trava a venda: ERP, CRM e WhatsApp integrados.',
 
+  // Texto de verdade logo abaixo do topo do perfil (quem não abre o currículo entende o que eu faço)
+  apresentacao: {
+    texto: 'Faço os sistemas de uma empresa trabalharem juntos e tiro da equipe o trabalho repetido. Construo tudo com IA e testo antes de ligar.',
+    exemplos: [
+      'O pedido que o vendedor fecha vai sozinho para o sistema que emite a nota fiscal.',
+      'O cliente recebe o boleto no WhatsApp um dia antes de vencer.',
+      'A compra suspeita é barrada antes de o produto sair do estoque.',
+      'Quatro áreas da empresa trabalham numa plataforma que eu construí do zero.',
+    ],
+  },
+
   // Ficha do topo (como no neofetch): chave, valor e, se quiser, a cor do valor ('ok' verde, 'numero' amarelo).
   // {nome}, {emUso} e {lema} são trocados pelo nome, pelo número de "Em uso hoje" e pela frase final.
   ficha: [

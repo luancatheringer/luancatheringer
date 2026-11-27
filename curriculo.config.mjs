@@ -19,6 +19,15 @@ export default {
   resumo:
     'Sou gestor de automação. Meu trabalho é fazer os sistemas de uma empresa conversarem entre si e tirar da equipe o trabalho repetido: passar pedido de um sistema para outro, avisar o cliente do boleto, conferir se o pagamento caiu, vigiar compra suspeita. Não venho da programação: construo com IA, no que hoje se chama vibe coding. Eu explico o problema em português, o Claude escreve o código comigo e eu testo, ajusto e coloco para funcionar. Tudo passa por teste antes de ligar, primeiro com um item e depois com o resto, e continua sendo acompanhado depois.',
 
+  // os 5 trabalhos mais fortes, uma linha cada (aparecem antes da lista completa)
+  destaques: [
+    'Construí do zero, com IA, a plataforma de gestão que quatro áreas da empresa usam todo dia.',
+    'Liguei o sistema de vendas ao de notas fiscais: o pedido passa sozinho para a empresa certa, sem ninguém digitar de novo.',
+    'Criei um alerta que barra compra suspeita antes de o produto sair: quatro pedidos suspeitos já foram barrados.',
+    'Coloquei no WhatsApp o boleto antes de vencer, a consulta de pedido pelo próprio cliente e o contato do site direto no vendedor.',
+    'Levei a fábrica para um sistema novo e o blog para um site novo, sem perder dados nem visitas do Google.',
+  ],
+
   glossario: [
     ['ERP', 'o sistema que emite as notas fiscais e controla o estoque da empresa'],
     ['CRM de vendas', 'o sistema onde os vendedores registram clientes e pedidos'],
