@@ -20,9 +20,9 @@ export default {
   ficha: [
     ['nome', '{nome}'],
     ['cargo', 'gestor de automação'],
-    ['faz', 'automação, integrações por API e sistemas sob medida'],
-    ['conecta', 'ERP, CRM, WhatsApp, marketplaces e loja virtual'],
-    ['usa', 'IA (vibe coding com o Claude), APIs e automação sem código'],
+    ['faz', 'automações que tiram o trabalho repetido da equipe'],
+    ['conecta', 'sistemas de venda, estoque, WhatsApp e lojas online'],
+    ['usa', 'IA (vibe coding com o Claude) e automação sem código'],
     ['em uso', '{emUso} sistemas e automações rodando no dia a dia'],
     ['status', 'aberto a novos projetos', 'ok'],
     ['lema', '{lema}'],
@@ -46,11 +46,11 @@ export default {
   },
 
   // Atualizações por dia na plataforma: commits do branch publicado, por data de autor no horário de Brasília
-  // (contado em 13/11/2026 às 22h). Vira o gráfico do luan --stats; a legenda é montada a partir destes dados.
+  // (contado em 27/11/2026). Vira o gráfico do luan --stats; a legenda é montada a partir destes dados.
   atividade: {
     titulo: 'atualizações por dia na plataforma',
     inicio: '2026-08-26',
-    fim: '2026-11-13',
+    fim: '2026-11-27',
     dias: [
       ['2026-08-26', 21], ['2026-08-27', 25], ['2026-08-28', 5], ['2026-08-31', 20], ['2026-09-01', 10], ['2026-09-02', 5],
       ['2026-09-03', 16], ['2026-09-04', 3], ['2026-09-08', 7], ['2026-09-09', 5], ['2026-09-11', 8], ['2026-09-14', 21],
@@ -60,7 +60,8 @@ export default {
       ['2026-10-13', 25], ['2026-10-14', 19], ['2026-10-15', 10], ['2026-10-16', 7], ['2026-10-19', 18], ['2026-10-20', 65],
       ['2026-10-21', 10], ['2026-10-22', 17], ['2026-10-23', 1], ['2026-10-26', 9], ['2026-10-27', 30], ['2026-10-28', 63],
       ['2026-10-29', 11], ['2026-10-30', 57], ['2026-11-03', 34], ['2026-11-04', 37], ['2026-11-05', 57], ['2026-11-06', 35],
-      ['2026-11-09', 33], ['2026-11-10', 25], ['2026-11-11', 56], ['2026-11-12', 34], ['2026-11-13', 43],
+      ['2026-11-09', 33], ['2026-11-10', 25], ['2026-11-11', 56], ['2026-11-12', 34], ['2026-11-13', 46], ['2026-11-16', 49], ['2026-11-17', 47], ['2026-11-18', 20], ['2026-11-19', 69],
+      ['2026-11-23', 39], ['2026-11-24', 30], ['2026-11-25', 77], ['2026-11-26', 26], ['2026-11-27', 35],
     ],
   },
 
@@ -71,15 +72,15 @@ export default {
       destaque: true,
       titulo: 'Plataforma de gestão',
       descricao: 'Sistema web feito com IA que reúne marketplaces, financeiro, comercial e marketing num lugar só.',
-      chamada: 'Começou nos marketplaces e hoje reúne financeiro, comercial e marketing, tudo em tempo real.',
+      chamada: 'Junta numa tela só o que fica espalhado em vários sistemas: vendas, financeiro, comercial e marketing.',
       // o que tem dentro (a lista com ✓; cabem 9 linhas)
       modulos: [
         'vendas ao vivo de três marketplaces',
         'atendimento ao cliente numa caixa só',
         'vigia de preço e proteção da marca',
         'estoque de todos os depósitos numa tabela',
-        'tarifas, impostos e margem por venda',
-        'conciliação e baixa no ERP com um clique',
+        'quanto sobra de cada venda',
+        'conferência do que caiu na conta',
         'central que avisa quando uma automação falha',
         'chat e chamadas de vídeo da equipe',
         'acesso por setor com verificação em duas etapas',
